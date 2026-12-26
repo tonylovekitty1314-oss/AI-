@@ -1,0 +1,39 @@
+# 預設封鎖所有檔案（此 Repo 為 Public，僅允許純文字進度與監督紀錄）
+*
+
+# 允許子目錄遍歷（若有需要）
+!*/
+
+# 嚴格白名單：只允許下列 Markdown 與設定檔
+!.gitignore
+!AGENTS.md
+!PROGRESS.md
+!FEEDBACK.md
+!README.md
+
+# 明確禁止任何敏感檔案或二進位大檔（防誤用 git add -f 以外之情況）
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.log
+*.env
+*.env.*
+*.key
+*.pem
+*secret*
+*token*
+*credential*
