@@ -1,6 +1,6 @@
 # Muse 監督同步規則（進度 Repo 專用）
 
-本目錄 `T:\Muse-AI-progress` 是對應 GitHub Repo `tonylovekitty1314-oss/AI-`（`main` 分支）的**純文字進度與監督紀錄庫**，供 Muse 每 30 分鐘自動檢查並評估方向與風險。
+本目錄（本機進度目錄）是對應 GitHub Repo `tonylovekitty1314-oss/AI-`（`main` 分支）的**純文字進度與監督紀錄庫**，供 Muse 每 30 分鐘自動檢查並評估方向與風險。
 
 ## 必要規則
 
@@ -18,4 +18,5 @@
    - 執行 `git add PROGRESS.md FEEDBACK.md`、`git commit` 並 `git push origin main`。
 3. **嚴格禁止洩漏與大檔上傳（Repo 為 Public）**：
    - 絕對不可將模型權重（`.safetensors` / `.ckpt` / `.pt` / `.bin`）、圖片（`.png` / `.jpg` / `.webp`）、壓縮檔（`.zip`）、訓練資料集、原始日誌或任何金鑰 / Token / 憑證複製到本目錄，也**絕對不可使用 `git add -f` 繞過 `.gitignore`**。
-   - 原專案檔案保留在 `T:\新增資料夾`，不要把原專案程式碼直接搬進本目錄。
+   - 原專案檔案保留在原專案目錄，不要把原專案程式碼直接搬進本目錄。
+   - **禁止在公開 Repo 的 `.md` 檔案中寫入本機磁碟機絕對路徑**，一律以「本機進度目錄」「原專案目錄」等通用描述代替。
