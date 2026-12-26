@@ -4,7 +4,7 @@
 
 ## 使用規範
 
-1. **Codex 在開始每個新里程碑或重大修改前**，必須先在 `T:\Muse-AI-progress` 執行 `git pull --rebase origin main`，並檢查本檔的「待處理指令」區（以及 GitHub Repo `tonylovekitty1314-oss/AI-` 的 Open Issues）。
+1. **Codex 在開始每個新里程碑或重大修改前**，必須先在本機進度目錄執行 `git pull --rebase origin main`，並檢查本檔的「待處理指令」區（以及 GitHub Repo `tonylovekitty1314-oss/AI-` 的 Open Issues）。
 2. 若有待處理項目，Codex 應在規劃與執行中回應或落實；完成後將該項目移至「已處理」區，並標註處理時間（UTC+8）與對應的里程碑編號，隨 `PROGRESS.md` 一同 commit 並 push。
 3. **本檔與整個 Repo 皆為 Public（公開）**，請勿寫入任何 API Key、Token、帳密或隱私資料。
 
@@ -18,5 +18,8 @@
 
 ## 已處理（Resolved）
 
+- **2026-12-27 05:14（UTC+8）｜公開 Repo 移除本機絕對路徑（對應里程碑 04 期間，原回饋時間 05:06）**
+  - 已移除公開 Repo 中 `AGENTS.md` 與 `FEEDBACK.md` 的所有本機磁碟機絕對路徑，全面改為「本機進度目錄」「原專案目錄」等通用描述；實際路徑僅保留於本機原專案目錄的 `AGENTS.md`。
+  - 驗收結果：掃描公開 Repo 所有 `.md` 檔案，確認零磁碟機絕對路徑殘留。
 - **2026-12-27 05:03（UTC+8）｜初始化監督設施**
-  - 已建立白名單 `.gitignore`（僅允許 `.md` 紀錄檔）、雙向回饋檔 `FEEDBACK.md`，以及 `T:\新增資料夾\AGENTS.md` 與 `T:\Muse-AI-progress\AGENTS.md` 持久化規則。
+  - 已建立白名單 `.gitignore`（僅允許 `.md` 紀錄檔）、雙向回饋檔 `FEEDBACK.md`，以及原專案目錄與本機進度目錄的 `AGENTS.md` 持久化規則。
