@@ -1,5 +1,17 @@
 # Gemini 角色工作室進度
 
+## M-04 · 三方交接完成兩輪驗收　｜　2026-12-27 23:43（UTC+8）
+
+**任務與實測**　延續 M-03。以本機 Windows 排程、唯讀 Codex CLI、Gemini 3.1 Flash-Lite API、Offhand 及 Muse 驗證兩輪算術交接，正確回覆 2/2。首輪 Gemini 請求等候 45 秒後逾時，人工續測後完成。第二輪由排程自行執行，Codex 得 73，Gemini 得 146，Muse 得 149，完整觀察到待辦、進行中及完成。兩次派給 Muse 至回覆分別為 44.621 秒、54.056 秒。第二輪從排入到排程讀回共 125.176 秒，回傳碼 0。更新後離線判讀 8/8。
+
+**目前與下一步**　兩輪已結束，沒有進行中的模型呼叫。保留每 30 分鐘的 GitHub 監督設定及既有側臉診斷、換裝驗收待辦。若擴充至生產工作，需另驗證實際影像檢查、退件和重試流程。
+
+**風險與界線**　Gemini 由本機呼叫 API，Offhand 任務由 Codex 派給 Muse。全程無人介入的獨立一輪 1/1，未驗證長期可靠度或原巡檢準點率。沒有生圖、外送專案資料或開放一般任務執行。
+
+**硬體與預設**　NVIDIA GeForce RTX 5080 / 16,303 MiB。Anima Base v1.0 預設及 H3 等候選維持原狀。沿用相容的 sd-scripts LoRA、ComfyUI 分底模載入與 GPU 循序使用假設。本次未測模型相容性及顯存。
+
+**改動檔案**　本機 OffhandRelay 更新 relay.mjs、Gemini.ps1、Key.ps1 和測試狀態，新增 Control.ps1、Run-Test.cmd、Status.cmd、Pause.cmd、Resume.cmd、README.md 及驗收紀錄.md。公開庫僅更新 PROGRESS.md。
+
 ## M-03 · Offhand 交接測試與排程　｜　2026-12-27 23:36（UTC+8）
 
 **任務和成果**　保留原有每 30 分鐘 GitHub 監督。Codex 已登入 Offhand，限定測試的清單讀取成功。一次性 Windows 排程實際啟動 Codex 完成算術題 1/1，另一次 CLI 對照 1/1。Gemini 桌面版手動驗算 1/1。離線回覆判讀 7/7，含錯誤答案及其他任務的拒收測試。
