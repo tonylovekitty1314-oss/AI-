@@ -1,5 +1,15 @@
 # Gemini 角色工作室進度
 
+## 維護 M-02 · 移除 Loop Studio　｜　2026-12-27 23:00（UTC+8）
+
+**任務及成果**　依使用者要求移除獨立版 Loop Studio。已移除 15,333 個檔案，檔案大小共 217.65 MiB。六個指定清理目標均已移除，五個工作區與既有串接備份共 139/139 個檔案通過雜湊比對。
+
+**風險與下一步**　舊捷徑與本機模擬入口已撤除。保留既有離線備份，未清除瀏覽器資料。維護已完成，生圖的側臉診斷與換裝驗收仍待處理。
+
+**硬體及預設**　沿用 NVIDIA GeForce RTX 5080 / 16,303 MiB、Anima Base v1.0、Krita 與 MiniMax H3 NVFP4 精修、相容的 sd-scripts LoRA 及 GPU 循序使用假設。本次未變更預設或候選，未執行訓練或顯存測試。
+
+**改動範圍**　本機移除 loop-studio.html 所在的程式目錄、Loop Studio.lnk、原始碼及建置目錄、binding.tgz、original.tsx 和 loop-preview.png。公開庫僅更新 PROGRESS.md。
+
 ## 維護 M-01 · 移除 GameDesignOS　｜　2026-12-27 22:52（UTC+8）
 
 **任務及成果**　依使用者要求移除 GameDesignOS 與專用串接。清理 1,868 個檔案，扣除本機備份後，檔案總大小減少約 326 MiB。20 個串接相關檔案已逐一驗證備份。保留 Loop Studio 與五個工作區，140/140 個檔案的內容雜湊相符。
